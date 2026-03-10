@@ -1,0 +1,1 @@
+export const dummyData = Array.from({length: 10}, (_, i) => ({id: i}));
